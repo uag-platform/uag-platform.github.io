@@ -5,10 +5,10 @@
   "description": "Marketing and technical showcase website for the Universal AI Governance (UAG Platform).",
   "license": "Apache-2.0",
   "author": "Adam Vasik",
-  "homepage": "https://uag-platform.github.io/uag.github.io/",
+  "homepage": "https://uag-platform.github.io/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/uag-platform/uag.github.io.git"
+    "url": "https://github.com/uag-platform/uag-platform.github.io.git"
   },
   "type": "module",
   "scripts": {
