@@ -1,0 +1,25 @@
+Universal AI Governance (UAG Platform) — Official Website
+Copyright 2026 Adam Vasik and the UAG Platform Contributors
+
+This repository (https://github.com/uag-platform/uag.github.io) contains the
+marketing and technical showcase website for the Universal AI Governance
+(UAG Platform) and UAG-Core Protocol project
+(https://github.com/uag-platform/uag).
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Regulatory & Compliance Notice:
+UAG provides technical governance, cryptographic enforcement, and
+audit-evidence controls designed to support alignment with EU frameworks
+including DORA (Regulation (EU) 2022/2554), NIS2 (Directive (EU) 2022/2555),
+the EU AI Act (Regulation (EU) 2024/1689), GDPR (Regulation (EU) 2016/679),
+and the Cyber Resilience Act (CRA). Software and documentation are provided
+"AS IS" under the Apache License, Version 2.0 without warranty of any kind and
+do not constitute legal advice or automatic regulatory compliance or
+certification. Deployers remain responsible for legal assessment, operational
+configuration, and compliance verification within their specific regulatory
+context.
