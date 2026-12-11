@@ -31,7 +31,7 @@ export const SITE_CONFIG = {
    *   - "dQw4w9WgXcQ"
    * Leave as "" to display the interactive storyboard & coming-soon cinema frame.
    */
-  youtubeVideoUrl: "",
+  youtubeVideoUrl: "https://youtu.be/AYSIiyxKpgQ",
 } as const;
 
 const YOUTUBE_ID_REGEX = /^[A-Za-z0-9_-]{11}$/;
